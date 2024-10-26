@@ -14,9 +14,9 @@ const TelegramBot = require("node-telegram-bot-api");
     const chatId = msg.chat.id;
 
     const username = msg.from.username ? msg.from.username : "Anonymous";
-    const isPremiumUser = msg.from.is_premium ? true : false;
+    // const isPremiumUser = msg.from.is_premium ? true : false;
 
-    console.log("Username:", username, isPremiumUser);
+    console.log("Username:", username);
 
     const tagsString = tagsArray.join(" ");
 
@@ -31,7 +31,7 @@ const TelegramBot = require("node-telegram-bot-api");
         inline_keyboard: [
           [
 
-            { text: "Play Now", web_app: { url: webAppUrl + `?username=${username}&premium=${isPremiumUser}` } },
+            { text: "Play Now", web_app: { url: webAppUrl + `?username=${username}&premium=true` } },
           ],
           [
             {
