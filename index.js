@@ -15,7 +15,7 @@ const TelegramBot = require("node-telegram-bot-api");
 
     const username = msg.from.username ? msg.from.username : "Anonymous";
     const isPremiumUser = msg.from.is_premium ? true : false;
-
+console.log(isPremiumUser,username)
     console.log("Username:", username, isPremiumUser);
 
     const tagsString = tagsArray.join(" ");
