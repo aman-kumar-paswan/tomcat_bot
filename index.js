@@ -2,7 +2,7 @@ const TelegramBot = require("node-telegram-bot-api");
 
 
   // const token = "7224438292:AAHVW3XVFVE2-mZyPnpSXKJ7foCkcww_O2Y";
-  const token = "7851933506:AAF-5SJEZsQI1r7h6IJNEEuLdX7Jh2n_Sr0"
+  const token = "7947457733:AAGAUS2epIAQuKLDUDdks48I0CkhfhYNSDA"
 
   const webAppUrl = "https://tomcat-frontend.vercel.app";
   // const webAppUrl = "https://d1af572ea084130911c448ebeb956524.serveo.net"
@@ -14,9 +14,9 @@ const TelegramBot = require("node-telegram-bot-api");
     const chatId = msg.chat.id;
 
     const username = msg.from.username ? msg.from.username : "Anonymous";
-    // const isPremiumUser = msg.from.is_premium ? true : false;
+    const isPremiumUser = msg.from.is_premium ? true : false;
 
-    console.log("Username:", username);
+    console.log("Username:", username, isPremiumUser);
 
     const tagsString = tagsArray.join(" ");
 
@@ -31,7 +31,7 @@ const TelegramBot = require("node-telegram-bot-api");
         inline_keyboard: [
           [
 
-            { text: "Play Now", web_app: { url: webAppUrl + `?username=${username}&premium=true` } },
+            { text: "Play Now", web_app: { url: webAppUrl + `?username=${username}&premium=${isPremiumUser}` } },
           ],
           [
             {
