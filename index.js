@@ -1,6 +1,6 @@
 const TelegramBot = require("node-telegram-bot-api");
 
-function initBot() {
+
   // const token = "7224438292:AAHVW3XVFVE2-mZyPnpSXKJ7foCkcww_O2Y";
   const token = "7788671722:AAFAtSGvpmGVJu4h-bNmF-DjLot1rtwGoiw"
 
@@ -10,6 +10,7 @@ function initBot() {
   const tagsArray = process.env.TAGS ? process.env.TAGS.split(",") : [];
 
   bot.onText(/\/start/, (msg) => {
+    console.log('runnign')
     const chatId = msg.chat.id;
 
     const username = msg.from.username ? msg.from.username : "Anonymous";
@@ -52,6 +53,3 @@ function initBot() {
 
 
 
-}
-
-initBot
