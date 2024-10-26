@@ -55,7 +55,7 @@
 const { Telegraf, Markup } = require("telegraf");
 const express = require("express");
 
-const TOKEN = "7788671722:AAFAtSGvpmGVJu4h-bNmF-DjLot1rtwGoiw";
+const TOKEN = "7851933506:AAF-5SJEZsQI1r7h6IJNEEuLdX7Jh2n_Sr0";
 const bot = new Telegraf(TOKEN);
 const app = express();
 app.use(express.json());
