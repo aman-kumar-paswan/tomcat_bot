@@ -21,8 +21,22 @@ console.log(isPremiumUser,username)
     const tagsString = tagsArray.join(" ");
 
     const text =
-      `Hello, <b>@${username}🌟</b> Welcome to TopCat Worlds.\n` +
-      `Born in the alleys of New York, Soon ruling on $TON Chain 🐱👑`;
+
+
+      `👋 Welcome to $TOPCAT ! 😺 \n
+
+      😼 You can earn #PAWS points by: \n
+      
+      1️⃣ Completing tasks \n
+      
+      2️⃣ Inviting friends \n
+      
+      3️⃣ Play the games \n
+      
+      ✈️  Future airdrops will be distributed based on your #PAWS points – the higher your score, the bigger your share! \n
+      
+      ✈️ Get started now to climb the leaderboard and boost your share in the upcoming AIRDROP!👇`
+
 
 
     bot.sendMessage(chatId, text, {
