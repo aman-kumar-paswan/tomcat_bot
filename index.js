@@ -23,17 +23,17 @@ console.log(isPremiumUser,username)
     const text =
 
 
-      `👋 Welcome to $TOPCAT ! 😺 \n
+      `👋 Welcome to $TOPCAT ! 😺
 
-      😼 You can earn #PAWS points by: \n
+      😼 You can earn #PAWS points by: 
       
-      1️⃣ Completing tasks \n
+      1️⃣ Completing tasks 
       
-      2️⃣ Inviting friends \n
+      2️⃣ Inviting friends 
       
-      3️⃣ Play the games \n
+      3️⃣ Play the games 
       
-      ✈️  Future airdrops will be distributed based on your #PAWS points – the higher your score, the bigger your share! \n
+      ✈️  Future airdrops will be distributed based on your #PAWS points – the higher your score, the bigger your share! 
       
       ✈️ Get started now to climb the leaderboard and boost your share in the upcoming AIRDROP!👇`
 
