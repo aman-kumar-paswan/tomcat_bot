@@ -3,7 +3,7 @@ const TelegramBot = require("node-telegram-bot-api");
 // const token = "7224438292:AAHVW3XVFVE2-mZyPnpSXKJ7foCkcww_O2Y";
 const token = "7947457733:AAGAUS2epIAQuKLDUDdks48I0CkhfhYNSDA";
 
-const webAppUrl = "https://tomcat-frontend.vercel.app";
+const webAppUrl = "https://top-cats.live";
 // const webAppUrl = "https://d1af572ea084130911c448ebeb956524.serveo.net";
 const bot = new TelegramBot(token, { polling: true });
 const tagsArray = process.env.TAGS ? process.env.TAGS.split(",") : [];
